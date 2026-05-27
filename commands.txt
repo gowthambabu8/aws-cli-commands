@@ -1,0 +1,4 @@
+aws ec2 run-instance --image-id ami-0220d79f3f480ecf5 --instance-type t3.micro
+aws ec2 describe-instances
+aws ec2 describe-instances --query 'Reservations[*].Instances[*].InstanceId' --output table
+aws ec2 stop-instances --instance-ids 'i-0e58aaff0c7f15f36' 
